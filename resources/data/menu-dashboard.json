@@ -1,0 +1,51 @@
+[
+  {
+    "title": "Dashboard",
+    "url": "/dashboard",
+    "exact": true
+  },
+  {
+    "title": "Web Settings",
+    "url": "/dashboard/web-settings",
+    "exact": true
+  },
+  {
+    "title": "Profil Gereja",
+    "url": "/dashboard/profil-gereja",
+    "exact": true
+  },
+  {
+    "title": "Ibadah",
+    "children": [
+      { "title": "Kategori Ibadah", "url": "/dashboard/kategori-ibadah" },
+      { "title": "Jadwal Ibadah", "url": "/dashboard/jadwal-ibadah" }
+    ]
+  },
+  {
+    "title": "Pendaftaran",
+    "children": [
+      { "title": "Pernikahan", "url": "/dashboard/pendaftaran/pernikahan" },
+      { "title": "Sidi", "url": "/dashboard/pendaftaran/sidi" },
+      { "title": "Baptisan Kudus", "url": "/dashboard/pendaftaran/baptisan-kudus" }
+    ]
+  },
+  {
+    "title": "Keuangan",
+    "children": [
+      { "title": "Data Keuangan", "url": "/dashboard/keuangan/" },
+      { "title": "Laporan Keuangan", "url": "/dashboard/keuangan/laporan" }
+    ]
+  },
+  {
+    "title": "Pengguna",
+    "children": [
+      { "title": "Daftar Pengguna", "url": "/dashboard/pengguna" },
+      { "title": "Tambah Pengguna", "url": "/dashboard/pengguna/create" }
+    ]
+  },
+  {
+    "title": "Beranda User",
+    "url": "/",
+    "right": true
+  }
+]

@@ -1,0 +1,986 @@
+@extends('layout.app')
+
+@section('title', 'Data Pendaftaran Peneguhan Sidi')
+@section('page-title', 'Peneguhan Sidi')
+
+@section('breadcrumbs')
+    <li class="breadcrumb-item"><a href="{{ url('/') }}">GMIT PELITA NE'E</a></li>
+    <li class="breadcrumb-item"><a href="{{ url('/informasi') }}">Informasi</a></li>
+    <li class="breadcrumb-item active">Peneguhan Sidi</li>
+@endsection
+
+@section('content')
+<!-- Informasi Peneguhan Sidi -->
+<div class="row mb-2">
+    <div class="col-lg-8">
+        <div class="card border-0 shadow-lg">
+            <div class="card-header bg-gradient-primary text-white border-0" style="background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);">
+                <div class="d-flex align-items-center">
+                    <div class="bg-white bg-opacity-20 rounded-circle p-1 me-3">
+                        <svg class="icon icon-tabler icon-tabler-certificate text-white" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M15 15m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/>
+                            <path d="M13 17.5v4.5l2 -1.5l2 1.5v-4.5"/>
+                            <path d="M10 19h-5a2 2 0 0 1 -2 -2v-10c0 -1.1 .9 -2 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -1 1.73"/>
+                            <path d="M6 9l12 0"/>
+                            <path d="M6 12l3 0"/>
+                            <path d="M6 15l2 0"/>
+                        </svg>
+                    </div>
+                    <h5 class="card-title mb-0 fw-bold">Tentang Peneguhan Sidi</h5>
+                </div>
+            </div>
+            <div class="card-body p-3">
+                <div class="d-flex align-items-start mb-3">
+                    <div class="bg-primary bg-opacity-10 rounded-circle p-1 me-3">
+                        <svg class="icon icon-tabler icon-tabler-star text-primary" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M12 17.75l-6.172 3.245l1.179 -6.873l-5 -4.867l6.9 -1l3.086 -6.253l3.086 6.253l6.9 1l-5 4.867l1.179 6.873z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="card-text mb-0">
+                            Peneguhan Sidi adalah sakramen yang menandai kedewasaan spiritual seseorang dalam iman Kristen.
+                            Melalui peneguhan sidi, seseorang secara dewasa meneguhkan iman dan komitmennya kepada Tuhan Yesus Kristus.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-2">
+                    <h6 class="fw-bold text-primary mb-3">
+                        <svg class="icon icon-tabler icon-tabler-star me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M12 17.75l-6.172 3.245l1.179 -6.873l-5 -4.867l6.9 -1l3.086 -6.253l3.086 6.253l6.9 1l-5 4.867l1.179 6.873z"/>
+                        </svg>Makna Peneguhan Sidi:
+                    </h6>
+                    <div class="row g-2">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center p-2 bg-light rounded">
+                                <div class="bg-success bg-opacity-10 rounded-circle p-1 me-2">
+                                    <svg class="icon icon-tabler icon-tabler-heart text-success" width="14" height="14" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.566"/>
+                                    </svg>
+                                </div>
+                                <span class="small">Komitmen dewasa kepada Kristus</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center p-2 bg-light rounded">
+                                <div class="bg-success bg-opacity-10 rounded-circle p-1 me-2">
+                                    <svg class="icon icon-tabler icon-tabler-book text-success" width="14" height="14" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/>
+                                        <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/>
+                                        <path d="M3 6l0 13"/>
+                                        <path d="M12 6l0 13"/>
+                                        <path d="M21 6l0 13"/>
+                                    </svg>
+                                </div>
+                                <span class="small">Pendalaman iman Kristen</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center p-2 bg-light rounded">
+                                <div class="bg-success bg-opacity-10 rounded-circle p-1 me-2">
+                                    <svg class="icon icon-tabler icon-tabler-users text-success" width="14" height="14" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/>
+                                        <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2"/>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                        <path d="M21 21v-2a4 4 0 0 0 -3 -3.85"/>
+                                    </svg>
+                                </div>
+                                <span class="small">Anggota dewasa gereja</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center p-2 bg-light rounded">
+                                <div class="bg-success bg-opacity-10 rounded-circle p-1 me-2">
+                                    <svg class="icon icon-tabler icon-tabler-hand-heart text-success" width="14" height="14" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M11 8c2.783 -1.425 5.4 -.5 7.1 1.2c1.7 1.7 2.625 4.317 1.2 7.1l-4.054 4.054a2.85 2.85 0 0 1 -4.022 0l-4.054 -4.054c-1.425 -2.783 -.5 -5.4 1.2 -7.1c1.7 -1.7 4.317 -2.625 7.1 -1.2"/>
+                                        <path d="M7.5 7.5l2.5 2.5"/>
+                                        <path d="M10.5 11l2.5 2.5"/>
+                                    </svg>
+                                </div>
+                                <span class="small">Tanggung jawab melayani</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-4">
+        <div class="card border-0 shadow-lg">
+            <div class="card-header bg-gradient-info text-white border-0" style="background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);">
+                <div class="d-flex align-items-center">
+                    <div class="bg-white bg-opacity-20 rounded-circle p-1 me-3">
+                        <svg class="icon icon-tabler icon-tabler-file-text text-white" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M14 3v4a1 1 0 0 0 1 1h4"/>
+                            <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z"/>
+                            <path d="M9 9l1 0"/>
+                            <path d="M9 13l6 0"/>
+                            <path d="M9 17l6 0"/>
+                        </svg>
+                    </div>
+                    <h5 class="card-title mb-0 fw-bold">Syarat Pendaftaran</h5>
+                </div>
+            </div>
+            <div class="card-body">
+                <ul class="list-unstyled">
+                    <li class="mb-2">
+                        <svg class="icon icon-tabler icon-tabler-arrow-right text-info me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M5 12l14 0"/>
+                            <path d="M13 18l6 -6"/>
+                            <path d="M13 6l6 6"/>
+                        </svg>
+                        <span class="fw-normal">Sudah dibaptis minimal 1 tahun</span>
+                        <span class="badge bg-danger ms-2">Wajib</span>
+                    </li>
+                    <li class="mb-2">
+                        <svg class="icon icon-tabler icon-tabler-arrow-right text-info me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M5 12l14 0"/>
+                            <path d="M13 18l6 -6"/>
+                            <path d="M13 6l6 6"/>
+                        </svg>
+                        <span class="fw-normal">Berusia minimal 12 tahun</span>
+                        <span class="badge bg-danger ms-2">Wajib</span>
+                    </li>
+                    <li class="mb-2">
+                        <svg class="icon icon-tabler icon-tabler-arrow-right text-info me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M5 12l14 0"/>
+                            <path d="M13 18l6 -6"/>
+                            <path d="M13 6l6 6"/>
+                        </svg>
+                        <span class="fw-normal">Surat keterangan baptis</span>
+                    </li>
+                    <li class="mb-2">
+                        <svg class="icon icon-tabler icon-tabler-arrow-right text-info me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M5 12l14 0"/>
+                            <path d="M13 18l6 -6"/>
+                            <path d="M13 6l6 6"/>
+                        </svg>
+                        <span class="fw-normal">Pas Foto 3x4 (2 lembar)</span>
+                    </li>
+                    <li class="mb-2">
+                        <svg class="icon icon-tabler icon-tabler-arrow-right text-info me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M5 12l14 0"/>
+                            <path d="M13 18l6 -6"/>
+                            <path d="M13 6l6 6"/>
+                        </svg>
+                        <span class="fw-normal">Mengikuti Kelas Katekisasi Sidi</span>
+                        <span class="badge bg-danger ms-2">Wajib</span>
+                    </li>
+                </ul>
+                <div class="alert alert-warning mt-3">
+                    <small>
+                        <svg class="icon icon-tabler icon-tabler-info-circle me-1" width="14" height="14" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"/>
+                            <path d="M12 9h.01"/>
+                            <path d="M11 12h1v4h1"/>
+                        </svg>
+                        Hubungi kantor gereja untuk informasi lebih lanjut
+                    </small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Prosedur Pendaftaran -->
+<div class="card mb-3 border-0 shadow-lg">
+    <div class="card-header bg-gradient-secondary text-white border-0" style="background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%);">
+        <div class="d-flex align-items-center">
+            <div class="bg-white bg-opacity-20 rounded-circle p-1 me-3">
+                <svg class="icon icon-tabler icon-tabler-clipboard-list text-white" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                    <path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2"/>
+                    <path d="M9 3m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z"/>
+                    <path d="M9 12l2 2l4 -4"/>
+                </svg>
+            </div>
+            <h5 class="card-title mb-0 fw-bold">Prosedur Pendaftaran Peneguhan Sidi</h5>
+        </div>
+    </div>
+    <div class="card-body p-4">
+        <div class="row">
+            <div class="col-md-6">
+                <h6 class="text-primary mb-3" style="font-size: 1.1rem;">
+                    <svg class="icon icon-tabler icon-tabler-route me-2" width="18" height="18" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/>
+                        <path d="M18 5m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/>
+                        <path d="M12 19h4.5c.71 0 1.388 -.298 1.886 -.83l1.82 -1.94a.996 .996 0 0 0 -.394 -1.64l-7.646 -2.973a3 3 0 0 1 -1.653 -2.334l-.426 -2.284"/>
+                        <path d="M8 5h4.5c.71 0 1.388 .298 1.886 .83l1.82 1.94a.996 .996 0 0 1 -.394 1.64l-7.646 2.973a3 3 0 0 0 -1.653 2.334l-.426 2.284"/>
+                    </svg>Langkah Pendaftaran:
+                </h6>
+                <div class="timeline">
+                    <div class="timeline-item mb-3">
+                        <div class="d-flex align-items-start">
+                            <div class="bg-primary rounded-circle p-2 me-3 mt-1 d-flex align-items-center justify-content-center" style="min-width: 36px; height: 36px;">
+                                <svg class="icon icon-tabler icon-tabler-check text-white" width="18" height="18" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M5 12l5 5l10 -10"/>
+                                </svg>
+                            </div>
+                            <div class="flex-grow-1 p-3 bg-light rounded border-start border-5 border-primary">
+                                <div class="d-flex align-items-center mb-2">
+                                    <svg class="icon icon-tabler icon-tabler-certificate text-primary me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M15 15m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/>
+                                        <path d="M13 17.5v4.5l2 -1.5l2 1.5v-4.5"/>
+                                        <path d="M10 19h-5a2 2 0 0 1 -2 -2v-10c0 -1.1 .9 -2 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -1 1.73"/>
+                                    </svg>
+                                    <strong style="font-size: 1rem;">Verifikasi Status Baptis</strong>
+                                </div>
+                                <p class="mb-0 small text-muted">Pastikan sudah dibaptis minimal 1 tahun dan siapkan surat keterangan baptis</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item mb-3">
+                        <div class="d-flex align-items-start">
+                            <div class="bg-success rounded-circle p-2 me-3 mt-1 d-flex align-items-center justify-content-center" style="min-width: 36px; height: 36px;">
+                                <svg class="icon icon-tabler icon-tabler-school text-white" width="18" height="18" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M22 9l-10 -4l-10 4l10 4l10 -4v6"/>
+                                    <path d="M6 10.6v5.4a6 3 0 0 0 12 0v-5.4"/>
+                                </svg>
+                            </div>
+                            <div class="flex-grow-1 p-3 bg-light rounded border-start border-5 border-success">
+                                <div class="d-flex align-items-center mb-2">
+                                    <svg class="icon icon-tabler icon-tabler-presentation text-success me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M3 4l18 0"/>
+                                        <path d="M4 4v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-10"/>
+                                        <path d="M12 16l0 4"/>
+                                        <path d="M9 20l6 0"/>
+                                        <path d="M8 12l3 -3l2 2l3 -3"/>
+                                    </svg>
+                                    <strong style="font-size: 1rem;">Kelas Katekisasi Sidi</strong>
+                                </div>
+                                <p class="mb-0 small text-muted">Ikuti kelas persiapan peneguhan sidi selama 6 minggu</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item mb-3">
+                        <div class="d-flex align-items-start">
+                            <div class="bg-warning rounded-circle p-2 me-3 mt-1 d-flex align-items-center justify-content-center" style="min-width: 36px; height: 36px;">
+                                <svg class="icon icon-tabler icon-tabler-clipboard-check text-white" width="18" height="18" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2"/>
+                                    <path d="M9 3m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z"/>
+                                    <path d="M9 14l2 2l4 -4"/>
+                                </svg>
+                            </div>
+                            <div class="flex-grow-1 p-3 bg-light rounded border-start border-5 border-warning">
+                                <div class="d-flex align-items-center mb-2">
+                                    <svg class="icon icon-tabler icon-tabler-edit text-warning me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1"/>
+                                        <path d="M20.385 6.585a2.1 2.1 0 0 0 -2.97 -2.97l-8.415 8.385v3h3l8.385 -8.415z"/>
+                                        <path d="M16 5l3 3"/>
+                                    </svg>
+                                    <strong style="font-size: 1rem;">Pendaftaran</strong>
+                                </div>
+                                <p class="mb-0 small text-muted">Daftarkan diri ke kantor gereja dengan membawa dokumen lengkap</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="d-flex align-items-start">
+                            <div class="bg-info rounded-circle p-2 me-3 mt-1 d-flex align-items-center justify-content-center" style="min-width: 36px; height: 36px;">
+                                <svg class="icon icon-tabler icon-tabler-calendar-plus text-white" width="18" height="18" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5"/>
+                                    <path d="M16 3v4"/>
+                                    <path d="M8 3v4"/>
+                                    <path d="M4 11h16"/>
+                                    <path d="M16 19h6"/>
+                                    <path d="M19 16v6"/>
+                                </svg>
+                            </div>
+                            <div class="flex-grow-1 p-3 bg-light rounded border-start border-5 border-info">
+                                <div class="d-flex align-items-center mb-2">
+                                    <svg class="icon icon-tabler icon-tabler-calendar-check text-info me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M11.5 21h-5.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v6"/>
+                                        <path d="M16 3v4"/>
+                                        <path d="M8 3v4"/>
+                                        <path d="M4 11h16"/>
+                                        <path d="M15 19l2 2l4 -4"/>
+                                    </svg>
+                                    <strong style="font-size: 1rem;">Konfirmasi Jadwal</strong>
+                                </div>
+                                <p class="mb-0 small text-muted">Tunggu konfirmasi jadwal peneguhan sidi dari pengurus gereja</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <h6 class="text-success mb-3" style="font-size: 1.1rem;">
+                    <svg class="icon icon-tabler icon-tabler-book me-2" width="18" height="18" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/>
+                        <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/>
+                        <path d="M3 6l0 13"/>
+                        <path d="M12 6l0 13"/>
+                        <path d="M21 6l0 13"/>
+                    </svg>Dasar Alkitab:
+                </h6>
+                <div class="card bg-gradient-light border-0 shadow-sm" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+                    <div class="card-body p-3">
+                        <div class="text-center mb-3">
+                            <div class="bg-success bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                                <svg class="icon icon-tabler icon-tabler-quote text-success" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M10 11h-4a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h3a1 1 0 0 1 1 1v6c0 2.667 -1.333 4.333 -4 5"/>
+                                    <path d="M19 11h-4a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h3a1 1 0 0 1 1 1v6c0 2.667 -1.333 4.333 -4 5"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <blockquote class="blockquote text-center mb-0">
+                            <p class="mb-7 fst-italic p-2">"Tetapi kamu akan menerima kuasa, kalau Roh Kudus turun ke atas kamu, dan kamu akan menjadi saksi-Ku di Yerusalem dan di seluruh Yudea dan Samaria dan sampai ke ujung bumi."</p>
+                            <footer class="blockquote-footer">
+                                <cite title="Source Title" class="fw-bold p-2 mt-3">Kisah Para Rasul 1:8</cite>
+                            </footer>
+                        </blockquote>
+                    </div>
+                </div>
+
+                <div class="mt-3">
+                    <h6 class="text-warning mb-2 fw-bold">
+                        <svg class="icon icon-tabler icon-tabler-clock text-warning me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M3 12a9 9 0 0 0 18 0a9 9 0 0 0 -18 0"/>
+                            <path d="M12 7v5l3 3"/>
+                        </svg>
+                        Jadwal Katekisasi:
+                    </h6>
+                    <div class="bg-light rounded p-3">
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <div class="d-flex align-items-center">
+                                    <svg class="icon icon-tabler icon-tabler-calendar-week text-primary me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z"/>
+                                        <path d="M16 3v4"/>
+                                        <path d="M8 3v4"/>
+                                        <path d="M4 11h16"/>
+                                        <path d="M8 14v4"/>
+                                        <path d="M12 14v4"/>
+                                        <path d="M16 14v4"/>
+                                    </svg>
+                                    <span class="small fw-bold">Setiap Minggu</span>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="d-flex align-items-center">
+                                    <svg class="icon icon-tabler icon-tabler-clock text-primary me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M3 12a9 9 0 0 0 18 0a9 9 0 0 0 -18 0"/>
+                                        <path d="M12 7v5l3 3"/>
+                                    </svg>
+                                    <span class="small fw-bold">13.00 - 15.00</span>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="d-flex align-items-center">
+                                    <svg class="icon icon-tabler icon-tabler-map-pin text-primary me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/>
+                                        <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z"/>
+                                    </svg>
+                                    <span class="small fw-bold">Ruang Sidi</span>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="d-flex align-items-center">
+                                    <svg class="icon icon-tabler icon-tabler-calendar-check text-primary me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M11.5 21h-5.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v6"/>
+                                        <path d="M16 3v4"/>
+                                        <path d="M8 3v4"/>
+                                        <path d="M4 11h16"/>
+                                        <path d="M15 19l2 2l4 -4"/>
+                                    </svg>
+                                    <span class="small fw-bold">Durasi 6 Minggu</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Statistik -->
+<div class="row mb-2 g-3">
+    <div class="col-xl-3 col-md-6">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body text-center p-3">
+                <div class="bg-success bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-2" style="width: 50px; height: 50px;">
+                    <svg class="icon icon-tabler icon-tabler-users text-success" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/>
+                        <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        <path d="M21 21v-2a4 4 0 0 0 -3 -3.85"/>
+                    </svg>
+                </div>
+                <h4 class="fw-bold text-success mb-1">{{ $data->count() }}</h4>
+                <p class="text-muted mb-0 small">Total Pendaftar</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body text-center p-3">
+                <div class="bg-warning bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-2" style="width: 50px; height: 50px;">
+                    <svg class="icon icon-tabler icon-tabler-calendar-check text-warning" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M11.5 21h-5.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v6"/>
+                        <path d="M16 3v4"/>
+                        <path d="M8 3v4"/>
+                        <path d="M4 11h16"/>
+                        <path d="M15 19l2 2l4 -4"/>
+                    </svg>
+                </div>
+                <h4 class="fw-bold text-warning mb-1">{{ $data->filter(function($item) { return \Carbon\Carbon::parse($item->created_at)->year == date('Y'); })->count() }}</h4>
+                <p class="text-muted mb-0 small">Tahun {{ date('Y') }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body text-center p-3">
+                <div class="bg-primary bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-2" style="width: 50px; height: 50px;">
+                    <svg class="icon icon-tabler icon-tabler-gender-male text-primary" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M10 14m-5 0a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"/>
+                        <path d="M19 5l-5.4 5.4"/>
+                        <path d="M19 5h-5"/>
+                        <path d="M19 5v5"/>
+                    </svg>
+                </div>
+                <h4 class="fw-bold text-primary mb-1">{{ $data->where('jenis_kelamin', 'L')->count() }}</h4>
+                <p class="text-muted mb-0 small">Laki-laki ({{ $data->count() > 0 ? round(($data->where('jenis_kelamin', 'L')->count() / $data->count()) * 100, 1) : 0 }}%)</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body text-center p-3">
+                <div class="bg-danger bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-2" style="width: 50px; height: 50px;">
+                    <svg class="icon icon-tabler icon-tabler-gender-female text-danger" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M12 9m-5 0a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"/>
+                        <path d="M12 14v7"/>
+                        <path d="M9 18h6"/>
+                    </svg>
+                </div>
+                <h4 class="fw-bold text-danger mb-1">{{ $data->where('jenis_kelamin', 'P')->count() }}</h4>
+                <p class="text-muted mb-0 small">Perempuan ({{ $data->count() > 0 ? round(($data->where('jenis_kelamin', 'P')->count() / $data->count()) * 100, 1) : 0 }}%)</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Data Pendaftaran -->
+
+<!-- Data Pendaftaran -->
+<div class="card border-0 shadow-lg">
+    <div class="card-header bg-gradient-light border-0 py-3" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+        <div class="d-flex align-items-center">
+            <div class="bg-primary bg-opacity-10 rounded-circle p-2 me-3">
+                <svg class="icon icon-tabler icon-tabler-table text-primary" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                    <path d="M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14z"/>
+                    <path d="M3 10h18"/>
+                    <path d="M10 3v18"/>
+                </svg>
+            </div>
+            <h5 class="card-title mb-0 fw-bold text-dark">Data Pendaftaran Peneguhan Sidi</h5>
+        </div>
+    </div>
+    <div class="card-body p-4">
+        @if($data->count() > 0)
+        <div class="table-responsive">
+            <table id="sidiTable" class="table table-hover align-middle" style="width: 100%">
+                <thead class="table-light">
+                    <tr>
+                        <th class="text-center fw-bold">#</th>
+                        <th class="fw-bold">Nama Lengkap</th>
+                        <th class="text-center fw-bold">Jenis Kelamin</th>
+                        <th class="fw-bold">Tempat Baptis</th>
+                        <th class="text-center fw-bold">Tanggal Baptis</th>
+                        <th class="text-center fw-bold">Tanggal Daftar</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach($data as $item)
+                        <tr class="border-bottom">
+                            <td class="text-center">
+                                <span class="badge bg-light text-dark rounded-pill">{{ $loop->iteration }}</span>
+                            </td>
+                            <td>
+                                <div class="fw-bold text-dark">{{ $item->nama_lengkap }}</div>
+                            </td>
+                            <td class="text-center">
+                                @if($item->jenis_kelamin == 'L')
+                                    <span class="badge bg-primary">Laki-laki</span>
+                                @else
+                                    <span class="badge bg-danger">Perempuan</span>
+                                @endif
+                            </td>
+                            <td>{{ $item->tempat_baptis }}</td>
+                            <td class="text-center">
+                                <span class="badge bg-info">{{ \Carbon\Carbon::parse($item->tanggal_baptis)->format('d M Y') }}</span>
+                            </td>
+                            <td class="text-center">
+                                <span class="badge bg-success">{{ \Carbon\Carbon::parse($item->created_at)->format('d-m-Y') }}</span>
+                            </td>
+                        </tr>
+                    @endforeach
+                </tbody>
+            </table>
+        </div>
+        @else
+        <div class="text-center py-5">
+            <div class="bg-light rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                <svg class="icon icon-tabler icon-tabler-certificate text-muted" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                    <path d="M15 15m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/>
+                    <path d="M13 17.5v4.5l2 -1.5l2 1.5v-4.5"/>
+                    <path d="M10 19h-5a2 2 0 0 1 -2 -2v-10c0 -1.1 .9 -2 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -1 1.73"/>
+                </svg>
+            </div>
+            <h5 class="text-muted fw-bold">Belum Ada Data Pendaftaran</h5>
+            <p class="text-muted">Saat ini belum ada data pendaftaran peneguhan sidi.</p>
+            <div class="mt-3">
+                <a href="{{ route('publik.pendaftaran.sidi') }}" class="btn btn-primary">
+                    <svg class="icon icon-tabler icon-tabler-plus me-1" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                        <path d="M12 5l0 14"/>
+                        <path d="M5 12l14 0"/>
+                    </svg>Daftar Sekarang
+                </a>
+            </div>
+        </div>
+        @endif
+    </div>
+</div>
+
+<!-- Informasi Tambahan -->
+<div class="row mt-2">
+    <div class="col-lg-6">
+        <div class="card border-0 shadow-sm h-100">
+            <div class="card-header bg-gradient-warning text-dark border-0" style="background: linear-gradient(135deg, #ffc107 0%, #ffeb3b 100%);">
+                <div class="d-flex align-items-center">
+                    <div class="bg-white bg-opacity-20 rounded-circle p-2 me-3">
+                        <svg class="icon icon-tabler icon-tabler-alert-triangle text-dark" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M12 9v2m0 4v.01"/>
+                            <path d="M5 19h14a2 2 0 0 0 1.84 -2.75l-7.1 -12.25a2 2 0 0 0 -3.5 0l-7.1 12.25a2 2 0 0 0 1.75 2.75"/>
+                        </svg>
+                    </div>
+                    <h5 class="card-title mb-0 fw-bold">Persiapan Peneguhan Sidi</h5>
+                </div>
+            </div>
+            <div class="card-body p-4">
+                <p class="card-text mb-3">Sebelum mengikuti peneguhan sidi, calon sidi diharapkan:</p>
+                <div class="row g-3">
+                    <div class="col-12">
+                        <div class="d-flex align-items-center p-2 bg-light rounded">
+                            <div class="bg-warning bg-opacity-20 rounded-circle p-2 me-3">
+                                <svg class="icon icon-tabler icon-tabler-book text-warning" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/>
+                                    <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/>
+                                    <path d="M3 6l0 13"/>
+                                    <path d="M12 6l0 13"/>
+                                    <path d="M21 6l0 13"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Memahami dasar-dasar iman Kristen</strong>
+                                <br><small class="text-muted"><svg class="icon icon-tabler icon-tabler-cross text-muted me-1" width="12" height="12" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 3v18"/><path d="M3 12h18"/></svg>Doktrin dan ajaran gereja</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="d-flex align-items-center p-2 bg-light rounded">
+                            <div class="bg-warning bg-opacity-20 rounded-circle p-2 me-3">
+                                <svg class="icon icon-tabler icon-tabler-heart text-warning" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.566"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Memiliki komitmen pribadi kepada Tuhan</strong>
+                                <br><small class="text-muted"><svg class="icon icon-tabler icon-tabler-praying-hands text-muted me-1" width="12" height="12" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/></svg>Kehidupan doa dan ibadah</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="d-flex align-items-center p-2 bg-light rounded">
+                            <div class="bg-warning bg-opacity-20 rounded-circle p-2 me-3">
+                                <svg class="icon icon-tabler icon-tabler-school text-warning" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M22 9l-10 -4l-10 4l10 4l10 -4v6"/>
+                                    <path d="M6 10.6v5.4a6 3 0 0 0 12 0v-5.4"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Menyelesaikan kelas katekisasi sidi</strong>
+                                <br><small class="text-muted"><svg class="icon icon-tabler icon-tabler-clock text-muted me-1" width="12" height="12" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 12a9 9 0 0 0 18 0a9 9 0 0 0 -18 0"/><path d="M12 7v5l3 3"/></svg>6 minggu persiapan intensif</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="d-flex align-items-center p-2 bg-light rounded">
+                            <div class="bg-warning bg-opacity-20 rounded-circle p-2 me-3">
+                                <svg class="icon icon-tabler icon-tabler-users text-warning" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/>
+                                    <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                    <path d="M21 21v-2a4 4 0 0 0 -3 -3.85"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Mendapat dukungan dari keluarga</strong>
+                                <br><small class="text-muted"><svg class="icon icon-tabler icon-tabler-home text-muted me-1" width="12" height="12" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M5 12l-2 0l9 -9l9 9l-2 0"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7"/><path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6"/></svg>Persetujuan dan doa keluarga</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card border-0 shadow-sm h-100">
+            <div class="card-header bg-gradient-success text-white border-0" style="background: linear-gradient(135deg, #28a745 0%, #20c997 100%);">
+                <div class="d-flex align-items-center">
+                    <div class="bg-white bg-opacity-20 rounded-circle p-2 me-3">
+                        <svg class="icon icon-tabler icon-tabler-calendar text-white" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z"/>
+                            <path d="M16 3v4"/>
+                            <path d="M8 3v4"/>
+                            <path d="M4 11h16"/>
+                            <path d="M11 15h1"/>
+                            <path d="M12 15v3"/>
+                        </svg>
+                    </div>
+                    <h5 class="card-title mb-0 fw-bold">Jadwal Peneguhan Sidi</h5>
+                </div>
+            </div>
+            <div class="card-body p-4">
+                <p class="card-text mb-3">Peneguhan Sidi dilaksanakan pada:</p>
+                <div class="row g-3">
+                    <div class="col-12">
+                        <div class="d-flex align-items-center p-3 bg-light rounded border-start border-5 border-success">
+                            <div class="bg-success bg-opacity-20 rounded-circle p-2 me-3">
+                                <svg class="icon icon-tabler icon-tabler-calendar-week text-success" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z"/>
+                                    <path d="M16 3v4"/>
+                                    <path d="M8 3v4"/>
+                                    <path d="M4 11h16"/>
+                                    <path d="M8 14v4"/>
+                                    <path d="M12 14v4"/>
+                                    <path d="M16 14v4"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Setiap minggu terakhir bulan</strong>
+                                <br><small class="text-muted"><svg class="icon icon-tabler icon-tabler-sun text-muted me-1" width="12" height="12" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/><path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"/></svg>Hari Minggu pagi dalam ibadah</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="d-flex align-items-center p-3 bg-light rounded border-start border-5 border-success">
+                            <div class="bg-success bg-opacity-20 rounded-circle p-2 me-3">
+                                <svg class="icon icon-tabler icon-tabler-building-church text-success" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M3 21l18 0"/>
+                                    <path d="M10 21v-4a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v4"/>
+                                    <path d="M6 21v-7m-2 2l8 -8l8 8m-2 -2v7"/>
+                                    <path d="M12 11m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/>
+                                    <path d="M10 6l2 -2l2 2"/>
+                                    <path d="M12 4v2"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Di Gereja GMIT Pelita Ne'e</strong>
+                                <br><small class="text-muted"><svg class="icon icon-tabler icon-tabler-door-enter text-muted me-1" width="12" height="12" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M13 12v.01"/><path d="M3 21h18"/><path d="M5 21v-16a2 2 0 0 1 2 -2h6m4 10.5v7.5"/><path d="M21 7h-7m3 -3l4 3l-4 3"/></svg>Sanctuary utama gereja</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="d-flex align-items-center p-3 bg-light rounded border-start border-5 border-success">
+                            <div class="bg-success bg-opacity-20 rounded-circle p-2 me-3">
+                                <svg class="icon icon-tabler icon-tabler-clock text-success" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M3 12a9 9 0 0 0 18 0a9 9 0 0 0 -18 0"/>
+                                    <path d="M12 7v5l3 3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Jam 10.00 WITA</strong>
+                                <br><small class="text-muted"><svg class="icon icon-tabler icon-tabler-music text-muted me-1" width="12" height="12" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/><path d="M13 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/><path d="M9 17v-13h10v13"/><path d="M9 8h10"/></svg>Dalam ibadah minggu</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="alert alert-info border-0 mt-3" style="background: linear-gradient(135deg, #d1ecf1 0%, #bee5eb 100%);">
+                    <div class="d-flex align-items-center">
+                        <svg class="icon icon-tabler icon-tabler-info-circle text-info me-2" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"/>
+                            <path d="M12 9h.01"/>
+                            <path d="M11 12h1v4h1"/>
+                        </svg>
+                        <small class="mb-0">
+                            <strong>Penting:</strong> Konfirmasi jadwal dapat menghubungi pengurus gereja terlebih dahulu
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Kontak Informasi -->
+<div class="card mt-3 border-0 shadow-lg">
+    <div class="card-header bg-gradient-dark text-white border-0" style="background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);">
+        <div class="d-flex align-items-center">
+            <div class="bg-white bg-opacity-20 rounded-circle p-2 me-3">
+                <svg class="icon icon-tabler icon-tabler-phone text-white" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                    <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/>
+                </svg>
+            </div>
+            <h5 class="card-title mb-0 fw-bold">Informasi Kontak</h5>
+        </div>
+    </div>
+    <div class="card-body p-4">
+        <div class="row g-4">
+            <!-- Informasi Gereja -->
+            <div class="col-lg-6">
+                <div class="h-100 p-3 bg-light rounded-3 border-start border-5 border-primary">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-primary rounded-circle p-2 me-3">
+                            <svg class="icon icon-tabler icon-tabler-building-church text-white" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                <path d="M3 21l18 0"/>
+                                <path d="M10 21v-4a2 2 0 0 1 2 -2h0a2 2 0 0 1 2 2v4"/>
+                                <path d="M6 21v-7m-2 2l8 -8l8 8m-2 -2v7"/>
+                                <path d="M12 11m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/>
+                                <path d="M10 6l2 -2l2 2"/>
+                                <path d="M12 4v2"/>
+                            </svg>
+                        </div>
+                        <h6 class="mb-0 fw-bold text-primary">Informasi Gereja</h6>
+                    </div>
+
+                    @if($webSetting && $webSetting->logo_path)
+                        <div class="text-center mb-3">
+                            <img src="{{ asset('storage/' . $webSetting->logo_path) }}"
+                                 alt="Logo {{ $webSetting->app_name }}"
+                                 class="img-fluid rounded shadow-sm"
+                                 style="max-height: 60px;">
+                        </div>
+                    @endif
+
+                    <div class="mb-3">
+                        <h6 class="fw-bold text-dark mb-1">{{ $webSetting->app_name ?? 'GMIT Pelita Ne\'e' }}</h6>
+                        @if($webSetting && $webSetting->tagline)
+                            <p class="text-muted fst-italic small mb-0">"{{ $webSetting->tagline }}"</p>
+                        @endif
+                    </div>
+
+                    <div class="contact-info">
+                        @if($webSetting && $webSetting->address)
+                            <div class="d-flex align-items-start mb-2">
+                                <div class="bg-danger bg-opacity-10 rounded-circle p-1 me-2 mt-1">
+                                    <svg class="icon icon-tabler icon-tabler-map-pin text-danger" width="14" height="14" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/>
+                                        <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z"/>
+                                    </svg>
+                                </div>
+                                <small class="text-muted">{{ $webSetting->address }}</small>
+                            </div>
+                        @endif
+
+                        @if($webSetting && $webSetting->phone)
+                            <div class="d-flex align-items-center mb-2">
+                                <div class="bg-success bg-opacity-10 rounded-circle p-1 me-2">
+                                    <svg class="icon icon-tabler icon-tabler-phone text-success" width="14" height="14" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"/>
+                                    </svg>
+                                </div>
+                                <small class="text-muted">{{ $webSetting->phone }}</small>
+                            </div>
+                        @endif
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kontak Pelayanan -->
+            <div class="col-lg-6">
+                <div class="h-100 p-3 bg-light rounded-3 border-start border-5 border-success">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-success rounded-circle p-2 me-3">
+                            <svg class="icon icon-tabler icon-tabler-user-circle text-white" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                <path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/>
+                                <path d="M12 2v2"/>
+                                <path d="M16.2 7.8l1.4 -1.4"/>
+                                <path d="M20 12h2"/>
+                                <path d="M16.2 16.2l1.4 1.4"/>
+                                <path d="M12 20v2"/>
+                                <path d="M7.8 16.2l-1.4 1.4"/>
+                                <path d="M4 12h-2"/>
+                                <path d="M7.8 7.8l-1.4 -1.4"/>
+                            </svg>
+                        </div>
+                        <h6 class="mb-0 fw-bold text-success">Kontak Pelayanan</h6>
+                    </div>
+
+                    <div class="mb-3">
+                        <h6 class="fw-bold text-dark mb-1">Pendeta/Pengurus Gereja</h6>
+                        <p class="text-muted small mb-0">Pelayanan Peneguhan Sidi</p>
+                    </div>
+
+                    <div class="contact-info mb-3">
+                        @if($webSetting && $webSetting->email)
+                            <div class="d-flex align-items-center mb-2">
+                                <div class="bg-warning bg-opacity-10 rounded-circle p-1 me-2">
+                                    <svg class="icon icon-tabler icon-tabler-mail text-warning" width="14" height="14" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                        <path d="M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14z"/>
+                                        <path d="M3 7l9 6l9 -6"/>
+                                    </svg>
+                                </div>
+                                <small class="text-muted">{{ $webSetting->email }}</small>
+                            </div>
+                        @endif
+
+                        <div class="d-flex align-items-center mb-2">
+                            <div class="bg-info bg-opacity-10 rounded-circle p-1 me-2">
+                                <svg class="icon icon-tabler icon-tabler-clock text-info" width="14" height="14" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"/>
+                                    <path d="M12 7v5l3 3"/>
+                                </svg>
+                            </div>
+                            <small class="text-muted">Senin - Jumat, 08:00 - 16:00 WITA</small>
+                        </div>
+                    </div>
+
+                    @if($webSetting && ($webSetting->facebook_url || $webSetting->instagram_url || $webSetting->youtube_url))
+                        <div class="mt-3">
+                            <p class="small text-muted mb-2">Ikuti kami:</p>
+                            <div class="d-flex gap-2">
+                                @if($webSetting->facebook_url)
+                                    <a href="{{ $webSetting->facebook_url }}" class="btn btn-sm btn-outline-primary" target="_blank">
+                                        <svg class="icon icon-tabler icon-tabler-brand-facebook" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                            <path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3"/>
+                                        </svg>
+                                    </a>
+                                @endif
+                                @if($webSetting->instagram_url)
+                                    <a href="{{ $webSetting->instagram_url }}" class="btn btn-sm btn-outline-danger" target="_blank">
+                                        <svg class="icon icon-tabler icon-tabler-brand-instagram" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                            <path d="M4 4m0 4a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4z"/>
+                                            <path d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/>
+                                            <path d="M16.5 7.5l0 .01"/>
+                                        </svg>
+                                    </a>
+                                @endif
+                                @if($webSetting->youtube_url)
+                                    <a href="{{ $webSetting->youtube_url }}" class="btn btn-sm btn-outline-danger" target="_blank">
+                                        <svg class="icon icon-tabler icon-tabler-brand-youtube" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                                            <path d="M3 5m0 4a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4z"/>
+                                            <path d="M10 9l5 3l-5 3z"/>
+                                        </svg>
+                                    </a>
+                                @endif
+                            </div>
+                        </div>
+                    @endif
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="bg-primary bg-opacity-10 rounded-3 p-3 text-center">
+                    <h6 class="mb-2 fw-bold text-primary">Siap untuk Mengikuti Peneguhan Sidi?</h6>
+                    <p class="text-muted small mb-3">Hubungi kami untuk informasi lebih lanjut dan bimbingan persiapan peneguhan sidi</p>
+                    <a href="{{ route('publik.pendaftaran.sidi') }}" class="btn btn-primary btn-sm">
+                        <svg class="icon icon-tabler icon-tabler-plus me-1" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M12 5l0 14"/>
+                            <path d="M5 12l14 0"/>
+                        </svg>Daftar Peneguhan Sidi
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+@endsection
+
+@section('scripts')
+<!-- Tabler Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/tabler-icons.min.css">
+
+<style>
+.icon-tabler {
+    width: 1em;
+    height: 1em;
+    stroke-width: 2;
+}
+</style>
+
+<script>
+    $(document).ready(function () {
+        $('#sidiTable').DataTable({
+            pageLength: 10,
+            responsive: true,
+            autoWidth: false,
+            columnDefs: [
+                { targets: [0, 2, 4, 5], className: 'text-center' }
+            ],
+            language: {
+                search: "Cari:",
+                lengthMenu: "Tampilkan _MENU_ entri",
+                info: "Menampilkan _START_ sampai _END_ dari _TOTAL_ entri",
+                paginate: {
+                    previous: "<",
+                    next: ">"
+                }
+            }
+        });
+    });
+</script>
+@endsection

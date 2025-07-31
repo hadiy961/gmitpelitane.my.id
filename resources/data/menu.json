@@ -1,0 +1,43 @@
+[
+  {
+    "title": "Beranda",
+    "url": "/",
+    "exact": true
+  },
+  {
+    "title": "Ibadah",
+    "children": [
+      { "title": "Ibadah Raya", "url": "/ibadah/ibadah-raya" },
+      { "title": "Kaum Ibu", "url": "/ibadah/kaum-ibu" },
+      { "title": "Kaum Bapak", "url": "/ibadah/kaum-bapak" },
+      { "title": "Rumah Tangga", "url": "/ibadah/rumah-tangga" },
+      { "title": "Pemuda", "url": "/ibadah/pemuda" },
+      { "title": "Part", "url": "/ibadah/part" }
+    ]
+  },
+  {
+    "title": "Informasi",
+    "children": [
+      { "title": "Pernikahan", "url": "/informasi/pernikahan" },
+      { "title": "Sidi", "url": "/informasi/sidi" },
+      { "title": "Baptisan Kudus", "url": "/informasi/baptisan-kudus" }
+    ]
+  },
+  {
+    "title": "Administrasi",
+    "children": [
+      { "title": "Kolekta & Natsar", "url": "/administrasi/kolekta-natsar" },
+      { "title": "Rayon", "url": "/administrasi/rayon" },
+      { "title": "Syukuran", "url": "/administrasi/syukuran" },
+      { "title": "Lelang", "url": "/administrasi/lelang" }
+    ]
+  },
+  {
+    "title": "Pendaftaran",
+    "children": [
+      { "title": "Pernikahan", "url": "/pendaftaran/pernikahan" },
+      { "title": "Sidi", "url": "/pendaftaran/sidi" },
+      { "title": "Baptis", "url": "/pendaftaran/baptisan-kudus" }
+    ]
+  }
+]
