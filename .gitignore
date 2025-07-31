@@ -15,10 +15,15 @@
 /node_modules
 /public/build
 /public/hot
-/public/storage
 /storage/*.key
 /storage/pail
+/storage/logs/*
+!/storage/logs/.gitignore
 /vendor
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Allow database and storage files for initial data
+!/database/database.sqlite
+!/storage/app/public/*

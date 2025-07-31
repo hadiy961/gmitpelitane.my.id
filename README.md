@@ -2,8 +2,10 @@
 
 [![Laravel](https://img.shields.io/badge/Laravel-10.x-red.svg)](https://laravel.com)
 [![PHP](https://img.shields.io/badge/PHP-8.1%2B-blue.svg)](https://php.net)
-[![MySQL](https://img.shields.io/badge/Database-MySQL%2FMariaDB-orange.svg)](https://mysql.com)
+[![MariaDB](https://img.shields.io/badge/Database-MariaDB-orange.svg)](https://mariadb.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3.x-38B2AC.svg)](https://tailwindcss.com)
+[![Sample Data](https://img.shields.io/badge/Sample%20Data-Included-green.svg)](https://github.com)
+[![Ready to Use](https://img.shields.io/badge/Status-Ready%20to%20Use-brightgreen.svg)](https://github.com)
 
 > **Sistem Manajemen Gereja Modern** - Aplikasi web berbasis Laravel untuk mengelola administrasi gereja, pendaftaran sakramen, dan komunikasi jemaat.
 
@@ -91,7 +93,7 @@ Menciptakan ekosistem digital yang mempermudah pelayanan gereja dan meningkatkan
 ### **Backend**
 - **Laravel 10.x** - PHP Framework
 - **PHP 8.1+** - Programming Language
-- **MySQL/MariaDB** - Database
+- **MariaDB** - Database System
 - **Laravel Breeze** - Authentication
 - **Spatie Permissions** - Role Management
 - **Laravel Notifications** - Email & Web Notifications
@@ -119,9 +121,16 @@ Menciptakan ekosistem digital yang mempermudah pelayanan gereja dan meningkatkan
 - PHP >= 8.1
 - Composer
 - Node.js & NPM
-- MySQL/MariaDB
+- MariaDB
 - Web Server (Apache/Nginx)
 ```
+
+### **⚠️ Catatan Penting**
+Repository ini sudah **termasuk database dan storage dengan data awal**:
+- 📁 **Database**: `database/database.sqlite` - Data sample untuk testing
+- 📁 **Storage**: `storage/app/public/` - File uploads dan gambar contoh
+- 🏗️ **Migrasi**: Lengkap dengan seeder untuk data awal
+- 👤 **Admin Account**: Siap pakai untuk akses langsung
 
 ### **1. Clone Repository**
 ```bash
@@ -148,7 +157,7 @@ php artisan key:generate
 ```
 
 ### **4. Database Configuration**
-Edit file `.env`:
+Edit file `.env` untuk MariaDB:
 ```env
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
@@ -158,23 +167,39 @@ DB_USERNAME=your_username
 DB_PASSWORD=your_password
 ```
 
-### **5. Database Migration & Seeding**
-```bash
-# Run migrations
-php artisan migrate
+**🎯 Alternatif: Gunakan SQLite (Data Sudah Tersedia)**
+```env
+DB_CONNECTION=sqlite
+DB_DATABASE=/absolute/path/to/database/database.sqlite
+```
 
-# Seed database with sample data
+### **5. Database Setup**
+```bash
+# Opsi 1: Gunakan database SQLite yang sudah ada (Rekomendasi)
+# Database sudah berisi data sample dan siap pakai
+php artisan storage:link
+
+# Opsi 2: Setup database baru di MariaDB
+php artisan migrate
 php artisan db:seed
 ```
 
 ### **6. Storage & Permissions**
 ```bash
-# Create storage link
+# Create storage link (Storage files sudah tersedia)
 php artisan storage:link
 
 # Set permissions (Linux/Mac)
 chmod -R 775 storage bootstrap/cache
 ```
+
+**📁 Data Storage yang Tersedia:**
+- `storage/app/public/dokumen/` - Dokumen baptisan
+- `storage/app/public/dokumen_sidi/` - Dokumen sidi
+- `storage/app/public/dokumen_pernikahan/` - Dokumen pernikahan
+- `storage/app/public/photos/` - Foto profil user
+- `storage/app/public/profil/` - Foto profil gereja
+- `storage/app/public/web_settings/` - Asset website
 
 ### **7. Build Assets**
 ```bash
@@ -191,6 +216,43 @@ php artisan serve
 ```
 
 Akses aplikasi di: `http://localhost:8000`
+
+---
+
+## 📊 Data Awal & Sample
+
+Repository ini sudah dilengkapi dengan **data awal lengkap** untuk memudahkan testing dan demonstrasi:
+
+### **🗄️ Database Sample (SQLite)**
+- **File**: `database/database.sqlite` (84KB)
+- **Isi Data**:
+  - ✅ User admin dan sample jemaat
+  - ✅ Data baptisan, sidi, dan pernikahan contoh
+  - ✅ Jadwal ibadah dan kategori
+  - ✅ Administrasi keuangan sample
+  - ✅ Notifikasi dan permission system
+  - ✅ Web settings dan profil gereja
+
+### **📁 Storage Files**
+- **Direktori**: `storage/app/public/`
+- **Konten**:
+  - 📄 **dokumen/**: Sample dokumen baptisan
+  - 📄 **dokumen_sidi/**: Sample dokumen sidi
+  - 💒 **dokumen_pernikahan/**: Sample dokumen pernikahan
+  - 👤 **photos/**: Foto profil user sample
+  - 🏛️ **profil/**: Logo dan foto gereja
+  - ⚙️ **web_settings/**: Asset dan gambar website
+
+### **👤 Default Accounts**
+```
+🔑 Admin Account:
+   Email: admin@gmitpelitane.my.id
+   Password: admin123
+
+👥 Sample Jemaat:
+   Email: jemaat@example.com
+   Password: password123
+```
 
 ---
 
@@ -253,6 +315,12 @@ Password: admin123
 
 ## 🗄️ Struktur Database
 
+### **Database System**
+- **Production**: MariaDB (Recommended)
+- **Development**: SQLite (Included in repository)
+- **Size**: ~84KB dengan data sample
+- **Tables**: 15+ tabel dengan relasi lengkap
+
 ### **Tabel Utama**
 ```sql
 users                    # Data jemaat dan admin
@@ -265,7 +333,17 @@ jadwal_ibadah           # Jadwal ibadah gereja
 administrasi_keuangan   # Data keuangan
 notifications           # Sistem notifikasi
 syarat_administratif    # Dokumen persyaratan
+profil_gereja           # Data profil gereja
+web_settings            # Pengaturan website
+kategori_ibadah         # Kategori dan jenis ibadah
 ```
+
+### **Sample Data**
+- 👥 **Users**: 5+ user dengan berbagai role
+- 💒 **Sakramen**: 10+ data baptisan, sidi, pernikahan
+- 📅 **Jadwal**: Jadwal ibadah reguler dan khusus
+- 💰 **Keuangan**: Data keuangan sample 6 bulan
+- 📧 **Notifikasi**: History notifikasi lengkap
 
 ### **Relasi Database**
 - User memiliki role dan permissions
@@ -363,14 +441,14 @@ copies or substantial portions of the Software.
 ## 📞 Kontak
 
 ### **Developer**
-- **Name**: Vedi Vediana
-- **Email**: vedivediana@gmail.com
+- **Name**: Hadiyatna Muflihun
+- **Email**: hadiy961@gmail.com
 - **GitHub**: [@vedivediana](https://github.com/vedivediana)
 
 ### **Gereja**
 - **GMIT Pelita Ne'e**
 - **Website**: [gmitpelitane.my.id](https://gmitpelitane.my.id)
-- **Email**: admin@gmitpelitane.my.id
+- **Email**: vedivediana@gmail.com
 
 ### **Support**
 - 🐛 **Bug Reports**: [GitHub Issues](https://github.com/vedivediana/gmitpelitane.my.id/issues)
