@@ -14,7 +14,7 @@
     <div class="col-lg-12">
         <div class="card">
             <img src="{{ $kategori->foto ? asset('storage/' . $kategori->foto) : asset('assets/images/default-image.jpg') }}"
-                 class="card-img-top" height="400" style="object-fit: cover;" alt="{{ $kategori->nama }}">
+                 class="card-img-top" height="400px" style="width:100%;height:550px;" alt="{{ $kategori->nama }}">
 
             <div class="card-body">
                 <div class="row">

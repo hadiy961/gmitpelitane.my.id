@@ -17,7 +17,7 @@
                 <i class="ti ti-info-circle me-2"></i>
                 <strong>Info:</strong> Anda dapat melihat riwayat pendaftaran pernikahan Anda di halaman <strong>Informasi Pernikahan</strong>
             </div>
-            <a href="{{ route('publik.informasi.pernikahan') }}" class="btn btn-outline-primary btn-sm">
+            <a href="{{ route('publik.my-pernikahan') }}" class="btn btn-outline-primary btn-sm">
                 <i class="ti ti-history me-1"></i>Lihat Informasi
             </a>
         </div>

@@ -64,7 +64,7 @@
                         </a>
 
                         <!-- item-->
-                        @if(Auth::user()->hasRole('jemaat'))
+                        @if(Auth::user()->hasRole('jemaat') || Auth::user()->hasRole('admin'))
                         <a href="{{ route('publik.my-baptisan') }}" class="dropdown-item">
                             <i class="ti ti-droplets me-1 fs-17 align-middle"></i>
                             <span class="align-middle">My Baptisan</span>
